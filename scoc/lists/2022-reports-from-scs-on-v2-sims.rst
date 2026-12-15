@@ -22,7 +22,7 @@ Reports from the Science Collaborations on the v2 simulations (2022)
    * - DESC-SCOC November 2022
      - `PDF <https://www.lsst.org/sites/default/files/documents/DESC-SCOC_November2022.pdf>`__
    * - SSSC V2.0 Cadence Simulations Key Points
-     - `PDF <https://www.lsst.org/sites/default/files/documents/SSSC_V2.0_Cadence_Simulations_Key_Points.pdf>`__
+     - `PDF <https://lsst-sssc.github.io/Files/SSSC_V2.0_Cadence_Simulations_Key_Points.pdf>`__
    * - TVS AGN SC V2.1 Feedback
      - `PDF <https://www.lsst.org/sites/default/files/documents/TVS_AGN_SC_v2.0-v2.1_feedback.pdf>`__
    * - TVS Microlensing V2.0-V2.1 Feedback

@@ -22,4 +22,4 @@ Notes from the second SCOC-Science Collaborations workshop (2021)
    * - Minutes Day 2 Session 4: Community-led session: AGN, TVS microlensing and Strong Lensing: together we stand!
      - `PDF <https://www.lsst.org/sites/default/files/documents/minutesTrilateralsession.pdf>`__
    * - SSSC 2nd SCOC workshop Post Reflections
-     - `PDF <https://www.lsst.org/sites/default/files/documents/SSSC_mini_cadence_note_Nov_2021_0.pdf>`__
+     - `PDF <https://lsst-sssc.github.io/Files/SSSC_mini_cadence_note_Nov_2021.pdf>`__
