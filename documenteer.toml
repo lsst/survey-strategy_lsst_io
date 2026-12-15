@@ -20,11 +20,10 @@ ignore = [
     # The SPIE Digital Library times out for the link checker (bot protection).
     "https://www.spiedigitallibrary.org/",
     "https://doi.org/10.1117/",
-    # The lsst.org services hosted in Tucson (DocuShare, the project meeting
-    # sites and the www.lsst.org document archive) do not accept connections
-    # from the link checker: every request times out (as of 2026-12).
+    # DocuShare is a valid Rubin service, but the link checker cannot reach it.
     "https://docushare.lsst.org/",
     "https://docushare.lsstcorp.org/",
+    # project.lsst.org still exists, but is behind a login.
     "https://project.lsst.org/meetings/",
     "https://www.lsst.org/sites/default/files/documents/"
 ]
