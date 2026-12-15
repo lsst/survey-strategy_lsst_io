@@ -14,12 +14,12 @@ Notes from the second SCOC-Science Collaborations workshop (2021)
    * - Title
      - Link
    * - DESC Letter
-     - `PDF <https://www.lsst.org/sites/default/files/documents/2021-11%20scoc%20workshop%20-%20desc%20follow%20up.pdf>`__
+     - :download:`PDF <documents/2021-11_scoc_workshop_desc_follow_up.pdf>`
    * - Blazar variability with the LSST
-     - `PDF <https://www.lsst.org/sites/default/files/documents/blazars_zeljko.pdf>`__
+     - :download:`PDF <documents/blazars_zeljko.pdf>`
    * - Enhancing LSST Science with Euclid DDP Summary
-     - `PDF <https://www.lsst.org/sites/default/files/documents/Enhancing_LSST_Science_with_Euclid-DDP_Summary-Nov2021.pdf>`__
+     - :download:`PDF <documents/Enhancing_LSST_Science_with_Euclid-DDP_Summary-Nov2021.pdf>`
    * - Minutes Day 2 Session 4: Community-led session: AGN, TVS microlensing and Strong Lensing: together we stand!
-     - `PDF <https://www.lsst.org/sites/default/files/documents/minutesTrilateralsession.pdf>`__
+     - :download:`PDF <documents/minutesTrilateralsession.pdf>`
    * - SSSC 2nd SCOC workshop Post Reflections
      - `PDF <https://lsst-sssc.github.io/Files/SSSC_mini_cadence_note_Nov_2021.pdf>`__
