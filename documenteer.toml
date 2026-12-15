@@ -25,5 +25,17 @@ ignore = [
     "https://docushare.lsstcorp.org/",
     # project.lsst.org still exists, but is behind a login.
     "https://project.lsst.org/meetings/",
-    "https://www.lsst.org/sites/default/files/documents/"
+    # www.lsst.org is retired; no new location for these documents found yet.
+    "https://www.lsst.org/sites/default/files/documents/2021-11%20scoc%20workshop%20-%20desc%20follow%20up.pdf",
+    "https://www.lsst.org/sites/default/files/documents/blazars_zeljko.pdf",
+    "https://www.lsst.org/sites/default/files/documents/Enhancing_LSST_Science_with_Euclid-DDP_Summary-Nov2021.pdf",
+    "https://www.lsst.org/sites/default/files/documents/minutesTrilateralsession.pdf",
+    "https://www.lsst.org/sites/default/files/documents/AGN_SC_TimeLag_metric_report.pdf",
+    "https://www.lsst.org/sites/default/files/documents/DESC-to-SCOC-20220610%20%282%29.pdf",
+    "https://www.lsst.org/sites/default/files/documents/DESC-SCOC_October2022.pdf",
+    "https://www.lsst.org/sites/default/files/documents/DESC-SCOC_November2022.pdf",
+    "https://www.lsst.org/sites/default/files/documents/TVS_AGN_SC_v2.0-v2.1_feedback.pdf",
+    "https://www.lsst.org/sites/default/files/documents/TVS_Microlensing_v2.0-2.1_feedback.pdf",
+    "https://www.lsst.org/sites/default/files/documents/TVS_SC_extrgalactic_v2.0-v2.1_feedback.pdf",
+    "https://www.lsst.org/sites/default/files/documents/TVS_SMWLV_SC-v2.0-v2.1_feedback.pdf"
 ]
