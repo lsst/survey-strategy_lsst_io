@@ -13,5 +13,16 @@ ignore = [
     "https://arxiv.org/pdf/.*#",
     "http://localhost",
     "https://minorplanetcenter.net//iau/info/MPOrbitFormat.html",
-    "https://www.minorplanetcenter.net/iau/MPCORB.html"
+    "https://www.minorplanetcenter.net/iau/MPCORB.html",
+    # IOP Publishing answers the link checker with 403 (bot protection).
+    "https://iopscience.iop.org/",
+    "https://doi.org/10.3847/",
+    # The SPIE Digital Library times out for the link checker (bot protection).
+    "https://www.spiedigitallibrary.org/",
+    "https://doi.org/10.1117/",
+    # DocuShare is a valid Rubin service, but the link checker cannot reach it.
+    "https://docushare.lsst.org/",
+    "https://docushare.lsstcorp.org/",
+    # project.lsst.org still exists, but is behind a login.
+    "https://project.lsst.org/meetings/"
 ]
